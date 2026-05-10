@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para la más bonita 💖</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(to bottom, #ffb6d9, #cba6ff);
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+    padding-bottom:50px;
+}
+
+h1{
+    margin-top:40px;
+    font-size:50px;
+    text-shadow:0 0 20px hotpink;
+    animation: brillo 2s infinite alternate;
+}
+
+@keyframes brillo{
+    from{
+        text-shadow:0 0 10px white;
+    }
+    to{
+        text-shadow:0 0 30px hotpink;
+    }
+}
+
+.seccion{
+    margin:50px auto;
+    width:90%;
+    max-width:800px;
+    background:rgba(255,255,255,0.15);
+    padding:25px;
+    border-radius:25px;
+    backdrop-filter:blur(8px);
+    animation: aparecer 1.5s ease;
+    box-shadow:0 0 25px rgba(255,255,255,0.2);
+}
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.seccion img{
+    width:100%;
+    max-width:280px;
+    border-radius:25px;
+    margin-bottom:20px;
+    box-shadow:0 0 25px rgba(255,255,255,0.6);
+    transition:0.5s;
+    animation:girar 6s infinite ease-in-out;
+}
+
+.seccion img:hover{
+    transform:scale(1.08);
+}
+
+@keyframes girar{
+    0%{
+        transform:rotate(0deg);
+    }
+    50%{
+        transform:rotate(3deg) scale(1.05);
+    }
+    100%{
+        transform:rotate(0deg);
+    }
+}
+
+.frase{
+    font-size:24px;
+    line-height:1.7;
+    text-shadow:0 0 10px rgba(255,255,255,0.6);
+}
+
+.final{
+    font-size:40px;
+    margin-top:40px;
+    animation:latido 1.5s infinite;
+    text-shadow:0 0 20px white;
+}
+
+@keyframes latido{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.1);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+
+/* Corazones flotando */
+
+.corazon{
+    position:fixed;
+    color:pink;
+    font-size:25px;
+    animation: flotar 6s linear infinite;
+    opacity:0.7;
+}
+
+@keyframes flotar{
+    0%{
+        transform:translateY(100vh) scale(1);
+        opacity:0;
+    }
+    50%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh) scale(1.5);
+        opacity:0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Para la más bonita 💖</h1>
+
+<div class="seccion">
+
+<img src="https://tse2.mm.bing.net/th/id/OIP.BDlwsW3uTq9d87ecbM717wHaRS?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Imagen bonita">
+
+<div class="frase">
+Que tengas una noche tan bonita como tu sonrisa 🌙✨
+</div>
+
+</div>
+
+<div class="seccion">
+
+<img src="https://i.pinimg.com/originals/76/01/d7/7601d7ca5af1065046a102f4d6344cf3.jpg" alt="Imagen bonita">
+
+<div class="frase">
+Espero que descanses muchísimo y sueñes cosas hermosas 💕
+</div>
+
+</div>
+
+<div class="seccion">
+
+<img src="https://th.bing.com/th/id/OIP.AmCY-w0IX6K71KqvRiy9DQHaHa?w=186&h=186&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Imagen bonita">
+
+<div class="frase">
+Cierra tus ojitos y deja que las estrellas cuiden tus sueños ✨💤
+</div>
+
+</div>
+
+<div class="final">
+Dulces sueños 🌙💖
+</div>
+
+<!-- Corazones -->
+
+<div class="corazon" style="left:10%; animation-delay:0s;">💖</div>
+<div class="corazon" style="left:30%; animation-delay:2s;">💕</div>
+<div class="corazon" style="left:50%; animation-delay:4s;">💗</div>
+<div class="corazon" style="left:70%; animation-delay:1s;">💞</div>
+<div class="corazon" style="left:90%; animation-delay:3s;">💓</div>
+
+</body>
+</html>
